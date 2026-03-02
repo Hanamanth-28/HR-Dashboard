@@ -1,0 +1,215 @@
+body{
+    margin:auto;
+}
+
+/* Navigation Wrapper */
+.nav-wrapper{
+    background-color: #ffff;
+    padding: 5px;
+    width: 100%;
+    position: sticky;
+    top: 0;
+    box-shadow: 3px 3px 5px 6px #ccc;
+    z-index: 1;
+}
+
+/* Logo Icon */
+#icon{
+    max-width: 200px;
+}
+
+/* Navigation List */
+.nav-list{
+    list-style: none;
+    padding: 0;
+    display: flex;
+    align-items: stretch;
+    justify-content: space-around;
+    width: 100%;
+}
+
+/* Navigation List Items */
+.nav-list li{
+    display: inline;
+    margin: 0;
+    padding-top: 26px;
+}
+
+/* Navigation Links */
+.nav-list li a{
+    color: #1b91db;
+    text-decoration: none;
+    padding: 22px;
+}
+
+/* Employees Section */
+.employees{
+    margin-left: 1.5%;
+}
+
+/* Employee List Container */
+.employee-list{
+    list-style: none;
+    padding-bottom: 10px;
+    display: inline-flex;
+    max-width: 100%;
+    flex-wrap: wrap;
+    background-color: #deeef2;
+    border-style: hidden;
+    border-radius: 10px;
+}
+
+/* Employee Card */
+.employee-card{
+    display: flex;
+    flex-wrap: wrap;
+    background-color: white;
+    border-style: hidden;
+    border-radius: 10px;
+    max-width: 100%;
+    margin: 20px;
+    padding: 15px;
+    box-shadow: 3px 3px 5px 6px #ccc;
+}
+
+/* Employee Image */
+.user-img{
+    float: left;
+    border-width: 2px;
+    border-style: solid;
+    border-radius: 100px;
+    border-color: #1b91db;
+}
+
+/* Employee Details */
+.employment-details{
+    display: block;
+    float: right;
+    margin-left: 20px;
+}
+
+/* Interviews Section */
+.interviews{
+    margin: 1.5%;
+    width: 25%;
+    list-style: none;
+    background-color: #deeef2;
+    border-style: hidden;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+/* Interview List Item */
+.list-item{
+    background-color: white;
+    margin: 20px;
+    padding: 10px;
+    box-shadow: 3px 3px 5px 6px #ccc;
+    border-style: hidden;
+    border-radius: 5px;
+}
+
+/* Accept and Reject Buttons */
+
+.accept-btn {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    width: auto;
+}
+
+.accept-btn:hover {
+    background-color: #218838;
+}
+
+.reject-btn {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.reject-btn:hover {
+    background-color: #c82333;
+}
+
+
+/* Modal Styling */
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 2;
+    padding-top: 100px;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5);
+}
+
+.modal-content {
+    background-color: white;
+    margin: auto;
+    padding: 20px;
+    width: 40%;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px gray;
+}
+
+.modal-header {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+
+/* Input Fields */
+
+input {
+    width: 95%;
+    padding: 8px;
+    margin: 5px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+
+/* Confirm Button */
+
+#confirmBtn, #confirmIntBtn {
+    background-color: #007bff;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#confirmBtn:hover,
+#confirmIntBtn:hover {
+    background-color: #0056b3;
+}
+
+
+/* Add Buttons */
+
+.btn {
+    background-color: #17a2b8;
+    color: white;
+    padding: 10px 20px;
+    margin: 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #138496;
+}
